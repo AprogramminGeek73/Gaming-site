@@ -1,0 +1,66 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+/* 🔥 Activate animation only after 10 */
+.container.active {
+  background: linear-gradient(
+    -45deg,
+    #f07603,
+    #f14a95,
+    #ff90f0,
+    #ff5457
+  );
+  background-size: 400% 400%;
+  animation: gradientMove 6s ease infinite;
+}
+
+/* 🎬 Animation */
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.batans{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.batans button{
+    margin-bottom: 10px;
+    gap: 10px;
+    font-size: 15px;
+}
+
+/* 💎 Button stays nice */
+.btn {
+  padding: 15px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
